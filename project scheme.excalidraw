@@ -1,0 +1,5573 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "1qJn0PvVW4-TA3-tM7yJZ",
+      "type": "text",
+      "x": 565.5854872349337,
+      "y": 38.0000000000001,
+      "width": 703.7138462611593,
+      "height": 59.9999999999999,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b8b",
+      "roundness": null,
+      "seed": 869262865,
+      "version": 454,
+      "versionNonce": 1510990385,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758449807427,
+      "link": null,
+      "locked": false,
+      "text": "Предприятие Угольная шахта",
+      "fontSize": 47.9999999999999,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Предприятие Угольная шахта",
+      "autoResize": false,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "k_vXwpvGbgezbInlf85gL",
+      "type": "text",
+      "x": 23,
+      "y": 288,
+      "width": 269.4766577148437,
+      "height": 62.00000000000002,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b8c",
+      "roundness": null,
+      "seed": 2014469489,
+      "version": 198,
+      "versionNonce": 1573188639,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758449815294,
+      "link": null,
+      "locked": false,
+      "text": "1) Шахтёры",
+      "fontSize": 49.60000000000001,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1) Шахтёры",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "xEXtMqrsyk6Is5-HiVPsm",
+      "type": "text",
+      "x": 993.9481170654301,
+      "y": 318,
+      "width": 585.0718383789062,
+      "height": 239.99999999999986,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b8d",
+      "roundness": null,
+      "seed": 773437695,
+      "version": 274,
+      "versionNonce": 428192337,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758449755947,
+      "link": null,
+      "locked": false,
+      "text": "2) Оборудование\nКирки - 3000 угля\nВентиляция - 15000 угля\nВагонетки - 50000 угля",
+      "fontSize": 47.99999999999997,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "2) Оборудование\nКирки - 3000 угля\nВентиляция - 15000 угля\nВагонетки - 50000 угля",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cTKlIBcqjzC8t0K4Uel3N",
+      "type": "freedraw",
+      "x": 980,
+      "y": 550,
+      "width": 585,
+      "height": 59,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b8g",
+      "roundness": null,
+      "seed": 1443340145,
+      "version": 337,
+      "versionNonce": 17273119,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758449764619,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          21
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          6,
+          22
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          12,
+          24
+        ],
+        [
+          14,
+          24
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          19,
+          25
+        ],
+        [
+          21,
+          25
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          29,
+          26
+        ],
+        [
+          30,
+          26
+        ],
+        [
+          32,
+          26
+        ],
+        [
+          34,
+          27
+        ],
+        [
+          37,
+          27
+        ],
+        [
+          38,
+          27
+        ],
+        [
+          41,
+          27
+        ],
+        [
+          43,
+          28
+        ],
+        [
+          47,
+          28
+        ],
+        [
+          51,
+          28
+        ],
+        [
+          53,
+          29
+        ],
+        [
+          57,
+          29
+        ],
+        [
+          60,
+          29
+        ],
+        [
+          63,
+          29
+        ],
+        [
+          66,
+          30
+        ],
+        [
+          68,
+          30
+        ],
+        [
+          70,
+          30
+        ],
+        [
+          74,
+          30
+        ],
+        [
+          77,
+          30
+        ],
+        [
+          79,
+          30
+        ],
+        [
+          82,
+          30
+        ],
+        [
+          84,
+          30
+        ],
+        [
+          87,
+          30
+        ],
+        [
+          89,
+          30
+        ],
+        [
+          91,
+          30
+        ],
+        [
+          94,
+          30
+        ],
+        [
+          97,
+          30
+        ],
+        [
+          100,
+          30
+        ],
+        [
+          103,
+          30
+        ],
+        [
+          106,
+          30
+        ],
+        [
+          110,
+          30
+        ],
+        [
+          113,
+          30
+        ],
+        [
+          117,
+          30
+        ],
+        [
+          120,
+          30
+        ],
+        [
+          123,
+          30
+        ],
+        [
+          127,
+          30
+        ],
+        [
+          130,
+          30
+        ],
+        [
+          133,
+          30
+        ],
+        [
+          138,
+          30
+        ],
+        [
+          140,
+          30
+        ],
+        [
+          144,
+          30
+        ],
+        [
+          147,
+          30
+        ],
+        [
+          151,
+          30
+        ],
+        [
+          154,
+          30
+        ],
+        [
+          158,
+          30
+        ],
+        [
+          161,
+          30
+        ],
+        [
+          165,
+          30
+        ],
+        [
+          169,
+          30
+        ],
+        [
+          172,
+          31
+        ],
+        [
+          176,
+          31
+        ],
+        [
+          179,
+          31
+        ],
+        [
+          183,
+          31
+        ],
+        [
+          186,
+          31
+        ],
+        [
+          189,
+          31
+        ],
+        [
+          192,
+          31
+        ],
+        [
+          195,
+          31
+        ],
+        [
+          198,
+          31
+        ],
+        [
+          202,
+          31
+        ],
+        [
+          205,
+          31
+        ],
+        [
+          208,
+          31
+        ],
+        [
+          210,
+          31
+        ],
+        [
+          212,
+          31
+        ],
+        [
+          215,
+          31
+        ],
+        [
+          216,
+          31
+        ],
+        [
+          218,
+          31
+        ],
+        [
+          219,
+          31
+        ],
+        [
+          221,
+          31
+        ],
+        [
+          222,
+          31
+        ],
+        [
+          224,
+          31
+        ],
+        [
+          225,
+          31
+        ],
+        [
+          226,
+          31
+        ],
+        [
+          227,
+          31
+        ],
+        [
+          229,
+          31
+        ],
+        [
+          230,
+          31
+        ],
+        [
+          231,
+          31
+        ],
+        [
+          232,
+          31
+        ],
+        [
+          233,
+          31
+        ],
+        [
+          234,
+          31
+        ],
+        [
+          236,
+          31
+        ],
+        [
+          237,
+          31
+        ],
+        [
+          238,
+          31
+        ],
+        [
+          239,
+          31
+        ],
+        [
+          239,
+          32
+        ],
+        [
+          239,
+          33
+        ],
+        [
+          240,
+          34
+        ],
+        [
+          241,
+          36
+        ],
+        [
+          241,
+          37
+        ],
+        [
+          242,
+          38
+        ],
+        [
+          242,
+          39
+        ],
+        [
+          243,
+          40
+        ],
+        [
+          244,
+          42
+        ],
+        [
+          244,
+          43
+        ],
+        [
+          245,
+          45
+        ],
+        [
+          246,
+          46
+        ],
+        [
+          247,
+          47
+        ],
+        [
+          247,
+          48
+        ],
+        [
+          248,
+          48
+        ],
+        [
+          249,
+          48
+        ],
+        [
+          250,
+          48
+        ],
+        [
+          251,
+          48
+        ],
+        [
+          252,
+          48
+        ],
+        [
+          253,
+          47
+        ],
+        [
+          254,
+          47
+        ],
+        [
+          255,
+          46
+        ],
+        [
+          257,
+          46
+        ],
+        [
+          258,
+          45
+        ],
+        [
+          259,
+          44
+        ],
+        [
+          260,
+          43
+        ],
+        [
+          261,
+          42
+        ],
+        [
+          262,
+          42
+        ],
+        [
+          263,
+          41
+        ],
+        [
+          264,
+          40
+        ],
+        [
+          265,
+          39
+        ],
+        [
+          265,
+          38
+        ],
+        [
+          266,
+          37
+        ],
+        [
+          266,
+          36
+        ],
+        [
+          266,
+          35
+        ],
+        [
+          266,
+          34
+        ],
+        [
+          266,
+          33
+        ],
+        [
+          267,
+          33
+        ],
+        [
+          267,
+          32
+        ],
+        [
+          268,
+          32
+        ],
+        [
+          269,
+          32
+        ],
+        [
+          270,
+          32
+        ],
+        [
+          271,
+          32
+        ],
+        [
+          272,
+          32
+        ],
+        [
+          273,
+          32
+        ],
+        [
+          274,
+          32
+        ],
+        [
+          276,
+          32
+        ],
+        [
+          277,
+          32
+        ],
+        [
+          279,
+          32
+        ],
+        [
+          281,
+          32
+        ],
+        [
+          282,
+          32
+        ],
+        [
+          285,
+          32
+        ],
+        [
+          287,
+          32
+        ],
+        [
+          289,
+          32
+        ],
+        [
+          292,
+          32
+        ],
+        [
+          294,
+          32
+        ],
+        [
+          296,
+          32
+        ],
+        [
+          299,
+          32
+        ],
+        [
+          302,
+          32
+        ],
+        [
+          303,
+          32
+        ],
+        [
+          307,
+          32
+        ],
+        [
+          309,
+          32
+        ],
+        [
+          312,
+          32
+        ],
+        [
+          314,
+          32
+        ],
+        [
+          317,
+          32
+        ],
+        [
+          320,
+          32
+        ],
+        [
+          323,
+          32
+        ],
+        [
+          326,
+          32
+        ],
+        [
+          329,
+          32
+        ],
+        [
+          332,
+          32
+        ],
+        [
+          336,
+          32
+        ],
+        [
+          340,
+          32
+        ],
+        [
+          344,
+          32
+        ],
+        [
+          345,
+          32
+        ],
+        [
+          348,
+          32
+        ],
+        [
+          351,
+          32
+        ],
+        [
+          355,
+          32
+        ],
+        [
+          357,
+          32
+        ],
+        [
+          361,
+          32
+        ],
+        [
+          364,
+          32
+        ],
+        [
+          367,
+          32
+        ],
+        [
+          371,
+          32
+        ],
+        [
+          373,
+          32
+        ],
+        [
+          377,
+          32
+        ],
+        [
+          381,
+          31
+        ],
+        [
+          384,
+          31
+        ],
+        [
+          387,
+          31
+        ],
+        [
+          390,
+          31
+        ],
+        [
+          393,
+          31
+        ],
+        [
+          397,
+          31
+        ],
+        [
+          400,
+          31
+        ],
+        [
+          403,
+          31
+        ],
+        [
+          406,
+          31
+        ],
+        [
+          408,
+          30
+        ],
+        [
+          411,
+          30
+        ],
+        [
+          414,
+          30
+        ],
+        [
+          417,
+          30
+        ],
+        [
+          420,
+          30
+        ],
+        [
+          422,
+          30
+        ],
+        [
+          426,
+          29
+        ],
+        [
+          428,
+          29
+        ],
+        [
+          431,
+          29
+        ],
+        [
+          434,
+          29
+        ],
+        [
+          437,
+          28
+        ],
+        [
+          439,
+          28
+        ],
+        [
+          443,
+          28
+        ],
+        [
+          445,
+          28
+        ],
+        [
+          449,
+          28
+        ],
+        [
+          451,
+          28
+        ],
+        [
+          454,
+          28
+        ],
+        [
+          457,
+          28
+        ],
+        [
+          459,
+          28
+        ],
+        [
+          462,
+          27
+        ],
+        [
+          465,
+          27
+        ],
+        [
+          467,
+          27
+        ],
+        [
+          470,
+          27
+        ],
+        [
+          473,
+          27
+        ],
+        [
+          475,
+          27
+        ],
+        [
+          478,
+          27
+        ],
+        [
+          480,
+          26
+        ],
+        [
+          482,
+          26
+        ],
+        [
+          484,
+          26
+        ],
+        [
+          486,
+          26
+        ],
+        [
+          489,
+          26
+        ],
+        [
+          491,
+          26
+        ],
+        [
+          493,
+          25
+        ],
+        [
+          495,
+          25
+        ],
+        [
+          497,
+          25
+        ],
+        [
+          499,
+          25
+        ],
+        [
+          501,
+          25
+        ],
+        [
+          504,
+          24
+        ],
+        [
+          508,
+          24
+        ],
+        [
+          509,
+          24
+        ],
+        [
+          511,
+          24
+        ],
+        [
+          514,
+          24
+        ],
+        [
+          516,
+          23
+        ],
+        [
+          517,
+          23
+        ],
+        [
+          519,
+          23
+        ],
+        [
+          521,
+          23
+        ],
+        [
+          522,
+          22
+        ],
+        [
+          524,
+          22
+        ],
+        [
+          526,
+          22
+        ],
+        [
+          528,
+          22
+        ],
+        [
+          530,
+          21
+        ],
+        [
+          532,
+          21
+        ],
+        [
+          534,
+          21
+        ],
+        [
+          536,
+          21
+        ],
+        [
+          537,
+          21
+        ],
+        [
+          539,
+          21
+        ],
+        [
+          541,
+          20
+        ],
+        [
+          542,
+          20
+        ],
+        [
+          544,
+          20
+        ],
+        [
+          545,
+          20
+        ],
+        [
+          546,
+          20
+        ],
+        [
+          547,
+          19
+        ],
+        [
+          549,
+          19
+        ],
+        [
+          550,
+          19
+        ],
+        [
+          551,
+          19
+        ],
+        [
+          552,
+          19
+        ],
+        [
+          554,
+          19
+        ],
+        [
+          555,
+          18
+        ],
+        [
+          556,
+          18
+        ],
+        [
+          557,
+          18
+        ],
+        [
+          558,
+          18
+        ],
+        [
+          558,
+          17
+        ],
+        [
+          559,
+          17
+        ],
+        [
+          560,
+          17
+        ],
+        [
+          561,
+          17
+        ],
+        [
+          562,
+          16
+        ],
+        [
+          563,
+          16
+        ],
+        [
+          564,
+          16
+        ],
+        [
+          565,
+          16
+        ],
+        [
+          566,
+          16
+        ],
+        [
+          567,
+          15
+        ],
+        [
+          568,
+          15
+        ],
+        [
+          569,
+          15
+        ],
+        [
+          570,
+          15
+        ],
+        [
+          571,
+          15
+        ],
+        [
+          572,
+          15
+        ],
+        [
+          573,
+          14
+        ],
+        [
+          575,
+          14
+        ],
+        [
+          576,
+          14
+        ],
+        [
+          577,
+          14
+        ],
+        [
+          577,
+          13
+        ],
+        [
+          578,
+          13
+        ],
+        [
+          579,
+          13
+        ],
+        [
+          580,
+          13
+        ],
+        [
+          581,
+          13
+        ],
+        [
+          582,
+          12
+        ],
+        [
+          583,
+          12
+        ],
+        [
+          583,
+          11
+        ],
+        [
+          584,
+          10
+        ],
+        [
+          584,
+          9
+        ],
+        [
+          584,
+          8
+        ],
+        [
+          585,
+          7
+        ],
+        [
+          585,
+          6
+        ],
+        [
+          585,
+          5
+        ],
+        [
+          585,
+          4
+        ],
+        [
+          585,
+          3
+        ],
+        [
+          585,
+          2
+        ],
+        [
+          585,
+          1
+        ],
+        [
+          585,
+          0
+        ],
+        [
+          585,
+          -1
+        ],
+        [
+          585,
+          -2
+        ],
+        [
+          585,
+          -3
+        ],
+        [
+          585,
+          -4
+        ],
+        [
+          585,
+          -6
+        ],
+        [
+          585,
+          -7
+        ],
+        [
+          585,
+          -8
+        ],
+        [
+          585,
+          -9
+        ],
+        [
+          585,
+          -10
+        ],
+        [
+          585,
+          -11
+        ],
+        [
+          585,
+          -11
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "3uUU7-7kalf3FC4ZZzUc9",
+      "type": "text",
+      "x": 1040.3364691162112,
+      "y": 614,
+      "width": 401.88336181640625,
+      "height": 68.99999999999996,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b8h",
+      "roundness": null,
+      "seed": 1904153951,
+      "version": 182,
+      "versionNonce": 383097873,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758449795399,
+      "link": null,
+      "locked": false,
+      "text": "Нужно заиметь 68000 угля за\n    наименьшее время",
+      "fontSize": 27.599999999999984,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Нужно заиметь 68000 угля за\n    наименьшее время",
+      "autoResize": false,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "0N_wROP7U7p-3SPaFZaPf",
+      "type": "arrow",
+      "x": 967,
+      "y": 92,
+      "width": 226,
+      "height": 234,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b8i",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1300718481,
+      "version": 229,
+      "versionNonce": 1112259057,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758449812039,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          135,
+          88
+        ],
+        [
+          226,
+          234
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false
+    },
+    {
+      "id": "u6Pw6m1tR_TeJTXPuBsx2",
+      "type": "text",
+      "x": -40,
+      "y": 431,
+      "width": 488.15966796875,
+      "height": 350,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b8k",
+      "roundness": null,
+      "seed": 493818751,
+      "version": 646,
+      "versionNonce": 792030769,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758450124420,
+      "link": null,
+      "locked": false,
+      "text": "Реализовать в отдельных функциях:\n1. Три структуры для каждого класса шахтёров\n(запускаются шахтёры в горутинах)\n\n2. Эти функции держатся на общем контексте, \nв случае чего можно уронить контекст и все\nшахтёры одновременно прекратят свою работу\n\n3. Есть глобальные переменные с счётчиками угля\nЕсть локальные переменные для каждого класса\nшахтёра для их энергии и т.д.\n\n4. Шахтёры хранятся в виде интерфейса:\nФункция Run() которая запускает шахтёра",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Реализовать в отдельных функциях:\n1. Три структуры для каждого класса шахтёров\n(запускаются шахтёры в горутинах)\n\n2. Эти функции держатся на общем контексте, \nв случае чего можно уронить контекст и все\nшахтёры одновременно прекратят свою работу\n\n3. Есть глобальные переменные с счётчиками угля\nЕсть локальные переменные для каждого класса\nшахтёра для их энергии и т.д.\n\n4. Шахтёры хранятся в виде интерфейса:\nФункция Run() которая запускает шахтёра",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "BW_LQxjSa1hqEkqxw60tE",
+      "type": "text",
+      "x": -25.47431711070493,
+      "y": 1031.6803900471746,
+      "width": 284.934016495078,
+      "height": 53.40296238840909,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b8y",
+      "roundness": null,
+      "seed": 1771681855,
+      "version": 1302,
+      "versionNonce": 876124287,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "Хранит информацию по каждому шахтёру:\n1. Класс шахтёра\n2. Кол-во оставшейся энергии шахтёра",
+      "fontSize": 14.240789970242423,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Хранит информацию по каждому шахтёру:\n1. Класс шахтёра\n2. Кол-во оставшейся энергии шахтёра",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "bhD1nLmqCG_uwj5qd-qxh",
+      "type": "rectangle",
+      "x": -40.3863818901728,
+      "y": 1003.0372275522714,
+      "width": 309.1750454065789,
+      "height": 97.78625302434044,
+      "angle": 0.00884932651625725,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b8z",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1601340703,
+      "version": 1016,
+      "versionNonce": 934228127,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "ExNkgqfCXY5KHygdKvPQP",
+      "type": "text",
+      "x": 65.7355823485901,
+      "y": 1009.632118054413,
+      "width": 103.35532358247939,
+      "height": 25.434984862204892,
+      "angle": 0.00884932651625725,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b90",
+      "roundness": null,
+      "seed": 86286737,
+      "version": 851,
+      "versionNonce": 484295871,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "MinerInfo1",
+      "fontSize": 20.347987889763917,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "MinerInfo1",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "h6QOso5eYwViUfkGlOGg7",
+      "type": "text",
+      "x": -42.76009313119795,
+      "y": 1396.5595968953185,
+      "width": 230.3540530270093,
+      "height": 144.931506849315,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b92",
+      "roundness": null,
+      "seed": 97456383,
+      "version": 994,
+      "versionNonce": 1667552479,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "AllWorkers (int)\nКоличество всех\nшахтёров за всё\nвремя",
+      "fontSize": 28.986301369863003,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "AllWorkers (int)\nКоличество всех\nшахтёров за всё\nвремя",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "FZaCarUrJ8lJFWmGkE7JN",
+      "type": "rectangle",
+      "x": -65.60255888462257,
+      "y": 1387.1075421007977,
+      "width": 270.1712328767123,
+      "height": 170.92465753424656,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b93",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2067142289,
+      "version": 799,
+      "versionNonce": 1121247487,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "IPQR0wh4K_kbKOmRt6ZO6",
+      "type": "rectangle",
+      "x": -63.42708595572503,
+      "y": 925.7103633662903,
+      "width": 559.2465753424657,
+      "height": 419.82876712328743,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9A",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1141081471,
+      "version": 470,
+      "versionNonce": 749627679,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "cqRhW_gl6vsb6hb8nlLBp",
+      "type": "text",
+      "x": -27.308013501097093,
+      "y": 1135.5759830047496,
+      "width": 284.934016495078,
+      "height": 53.40296238840909,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9B",
+      "roundness": null,
+      "seed": 2090933567,
+      "version": 1299,
+      "versionNonce": 241298751,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "Хранит информацию по каждому шахтёру:\n1. Класс шахтёра\n2. Кол-во оставшейся энергии шахтёра",
+      "fontSize": 14.240789970242423,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Хранит информацию по каждому шахтёру:\n1. Класс шахтёра\n2. Кол-во оставшейся энергии шахтёра",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "FXOG3OKYx3vv4NxFX2zaE",
+      "type": "rectangle",
+      "x": -42.22007828056496,
+      "y": 1106.9328205098466,
+      "width": 309.1750454065789,
+      "height": 97.78625302434044,
+      "angle": 0.00884932651625725,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9C",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 304684383,
+      "version": 998,
+      "versionNonce": 1397747039,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "YKm1EcwvAGpUvZkXt2Oht",
+      "type": "text",
+      "x": 63.90177721811759,
+      "y": 1113.5522867512889,
+      "width": 108.90965814459813,
+      "height": 25.434984862204892,
+      "angle": 0.00884932651625725,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9D",
+      "roundness": null,
+      "seed": 318511487,
+      "version": 847,
+      "versionNonce": 650701183,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "MinerInfo2",
+      "fontSize": 20.347987889763917,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "MinerInfo2",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "Q2j3KxsGnDkQO4rDIjZsg",
+      "type": "text",
+      "x": 96.47017431824753,
+      "y": 1193.5185825443723,
+      "width": 24.34469334850573,
+      "height": 37.02054794520549,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9E",
+      "roundness": null,
+      "seed": 1659998033,
+      "version": 393,
+      "versionNonce": 1980588447,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "...",
+      "fontSize": 29.61643835616437,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "...",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "xQVrxmZApvGW3z8_ouI6q",
+      "type": "text",
+      "x": -29.814872646669926,
+      "y": 1259.9124541435433,
+      "width": 284.934016495078,
+      "height": 53.40296238840909,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9F",
+      "roundness": null,
+      "seed": 2102465247,
+      "version": 1364,
+      "versionNonce": 843961791,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "Хранит информацию по каждому шахтёру:\n1. Класс шахтёра\n2. Кол-во оставшейся энергии шахтёра",
+      "fontSize": 14.240789970242423,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Хранит информацию по каждому шахтёру:\n1. Класс шахтёра\n2. Кол-во оставшейся энергии шахтёра",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "OCHAoNjpfQQLA7ZKPrEpg",
+      "type": "rectangle",
+      "x": -44.726937426137795,
+      "y": 1231.2692916486403,
+      "width": 309.1750454065789,
+      "height": 97.78625302434044,
+      "angle": 0.00884932651625725,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9G",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 277438207,
+      "version": 1063,
+      "versionNonce": 1386923487,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "WVvaGZqM-hJGzo5hEycbs",
+      "type": "text",
+      "x": 61.39494515797398,
+      "y": 1237.8826364632403,
+      "width": 107.5261615073844,
+      "height": 25.434984862204892,
+      "angle": 0.00884932651625725,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9H",
+      "roundness": null,
+      "seed": 186853151,
+      "version": 914,
+      "versionNonce": 372552191,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "MinerInfoN",
+      "fontSize": 20.347987889763917,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "MinerInfoN",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "T5jKx_4xEEquLGmz0fDTc",
+      "type": "text",
+      "x": 63.219171669488816,
+      "y": 928.861048297797,
+      "width": 311.463974208048,
+      "height": 63.01369863013698,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9I",
+      "roundness": null,
+      "seed": 1853933375,
+      "version": 467,
+      "versionNonce": 99359263,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "            Miners \nсрез объектов типа Miner",
+      "fontSize": 25.205479452054792,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "            Miners \nсрез объектов типа Miner",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "H9_2a8LTnGriqTzFcn3nD",
+      "type": "rectangle",
+      "x": -116.90746212445731,
+      "y": 844.4927073541139,
+      "width": 665.5821917808219,
+      "height": 766.6666666666665,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9J",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1908316529,
+      "version": 383,
+      "versionNonce": 918650431,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "oaXk7H32mGtiVuNBBKUJN",
+      "type": "freedraw",
+      "x": -95.90289591441166,
+      "y": 1122.803209637219,
+      "width": 17.066210045662114,
+      "height": 34.132420091324136,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9K",
+      "roundness": null,
+      "seed": 809349983,
+      "version": 205,
+      "versionNonce": 1268080223,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1.3127853881278686,
+          -1.3127853881279132
+        ],
+        [
+          1.3127853881278686,
+          -2.6255707762556475
+        ],
+        [
+          2.625570776255693,
+          -3.9383561643835607
+        ],
+        [
+          2.625570776255693,
+          -5.251141552511474
+        ],
+        [
+          3.938356164383561,
+          -7.8767123287671215
+        ],
+        [
+          6.563926940639254,
+          -9.189497716895035
+        ],
+        [
+          7.876712328767122,
+          -10.50228310502277
+        ],
+        [
+          7.876712328767122,
+          -11.815068493150683
+        ],
+        [
+          10.502283105022816,
+          -14.44063926940633
+        ],
+        [
+          11.815068493150683,
+          -15.753424657534243
+        ],
+        [
+          11.815068493150683,
+          -17.066210045662157
+        ],
+        [
+          13.127853881278552,
+          -18.37899543378989
+        ],
+        [
+          13.127853881278552,
+          -19.691780821917803
+        ],
+        [
+          13.127853881278552,
+          -17.066210045662157
+        ],
+        [
+          13.127853881278552,
+          -14.44063926940633
+        ],
+        [
+          13.127853881278552,
+          -11.815068493150683
+        ],
+        [
+          13.127853881278552,
+          -9.189497716895035
+        ],
+        [
+          14.440639269406377,
+          -6.563926940639208
+        ],
+        [
+          14.440639269406377,
+          -2.6255707762556475
+        ],
+        [
+          15.753424657534245,
+          -1.3127853881279132
+        ],
+        [
+          15.753424657534245,
+          2.6255707762556475
+        ],
+        [
+          15.753424657534245,
+          3.9383561643835607
+        ],
+        [
+          17.066210045662114,
+          6.563926940639208
+        ],
+        [
+          17.066210045662114,
+          7.8767123287671215
+        ],
+        [
+          17.066210045662114,
+          10.50228310502277
+        ],
+        [
+          17.066210045662114,
+          11.815068493150683
+        ],
+        [
+          17.066210045662114,
+          13.127853881278595
+        ],
+        [
+          17.066210045662114,
+          14.44063926940633
+        ],
+        [
+          17.066210045662114,
+          14.44063926940633
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "W_Z46YlnacWM1pWk2yo8q",
+      "type": "freedraw",
+      "x": -80.1494712568774,
+      "y": 1093.9219310984058,
+      "width": 17.066210045662114,
+      "height": 52.51141552511421,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9L",
+      "roundness": null,
+      "seed": 1050380785,
+      "version": 205,
+      "versionNonce": 926431871,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1.3127853881278686,
+          1.3127853881279135
+        ],
+        [
+          2.625570776255693,
+          3.938356164383561
+        ],
+        [
+          5.25114155251143,
+          7.876712328767122
+        ],
+        [
+          6.563926940639254,
+          9.189497716895037
+        ],
+        [
+          9.18949771689499,
+          13.127853881278597
+        ],
+        [
+          11.815068493150683,
+          18.378995433790074
+        ],
+        [
+          13.127853881278552,
+          19.691780821917806
+        ],
+        [
+          13.127853881278552,
+          21.00456621004572
+        ],
+        [
+          14.440639269406377,
+          22.317351598173634
+        ],
+        [
+          15.753424657534245,
+          24.94292237442928
+        ],
+        [
+          15.753424657534245,
+          27.56849315068493
+        ],
+        [
+          17.066210045662114,
+          30.194063926940757
+        ],
+        [
+          17.066210045662114,
+          31.50684931506849
+        ],
+        [
+          17.066210045662114,
+          34.13242009132432
+        ],
+        [
+          17.066210045662114,
+          35.44520547945205
+        ],
+        [
+          17.066210045662114,
+          36.75799086757996
+        ],
+        [
+          17.066210045662114,
+          39.38356164383561
+        ],
+        [
+          17.066210045662114,
+          40.696347031963526
+        ],
+        [
+          17.066210045662114,
+          42.00913242009144
+        ],
+        [
+          17.066210045662114,
+          43.321917808219176
+        ],
+        [
+          17.066210045662114,
+          44.63470319634709
+        ],
+        [
+          15.753424657534245,
+          44.63470319634709
+        ],
+        [
+          15.753424657534245,
+          45.947488584475
+        ],
+        [
+          15.753424657534245,
+          47.26027397260273
+        ],
+        [
+          14.440639269406377,
+          48.573059360730646
+        ],
+        [
+          14.440639269406377,
+          49.88584474885856
+        ],
+        [
+          14.440639269406377,
+          51.198630136986296
+        ],
+        [
+          13.127853881278552,
+          52.51141552511421
+        ],
+        [
+          13.127853881278552,
+          52.51141552511421
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "y6wbTce5eI_WRIYegtKsA",
+      "type": "freedraw",
+      "x": -109.03074979569021,
+      "y": 1441.8100589522874,
+      "width": 27.56849315068493,
+      "height": 23.630136986301366,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9M",
+      "roundness": null,
+      "seed": 1005035455,
+      "version": 210,
+      "versionNonce": 1047171743,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1.3127853881278686,
+          0
+        ],
+        [
+          2.625570776255737,
+          0
+        ],
+        [
+          5.25114155251143,
+          1.3127853881279135
+        ],
+        [
+          6.563926940639298,
+          1.3127853881279135
+        ],
+        [
+          7.876712328767122,
+          1.3127853881279135
+        ],
+        [
+          10.50228310502286,
+          2.625570776255648
+        ],
+        [
+          11.815068493150683,
+          2.625570776255648
+        ],
+        [
+          13.127853881278552,
+          2.625570776255648
+        ],
+        [
+          13.127853881278552,
+          3.938356164383561
+        ],
+        [
+          14.440639269406422,
+          3.938356164383561
+        ],
+        [
+          14.440639269406422,
+          5.251141552511474
+        ],
+        [
+          14.440639269406422,
+          6.563926940639209
+        ],
+        [
+          14.440639269406422,
+          7.876712328767122
+        ],
+        [
+          14.440639269406422,
+          9.189497716895037
+        ],
+        [
+          13.127853881278552,
+          10.502283105022771
+        ],
+        [
+          11.815068493150683,
+          11.815068493150683
+        ],
+        [
+          10.50228310502286,
+          13.127853881278597
+        ],
+        [
+          9.18949771689499,
+          13.127853881278597
+        ],
+        [
+          7.876712328767122,
+          14.440639269406331
+        ],
+        [
+          6.563926940639298,
+          15.753424657534245
+        ],
+        [
+          6.563926940639298,
+          17.06621004566216
+        ],
+        [
+          6.563926940639298,
+          18.378995433789893
+        ],
+        [
+          6.563926940639298,
+          19.691780821917806
+        ],
+        [
+          9.18949771689499,
+          21.00456621004572
+        ],
+        [
+          10.50228310502286,
+          21.00456621004572
+        ],
+        [
+          13.127853881278552,
+          22.317351598173452
+        ],
+        [
+          14.440639269406422,
+          22.317351598173452
+        ],
+        [
+          17.066210045662114,
+          22.317351598173452
+        ],
+        [
+          19.691780821917806,
+          22.317351598173452
+        ],
+        [
+          22.317351598173545,
+          23.630136986301366
+        ],
+        [
+          23.630136986301366,
+          23.630136986301366
+        ],
+        [
+          26.255707762557105,
+          23.630136986301366
+        ],
+        [
+          27.56849315068493,
+          23.630136986301366
+        ],
+        [
+          27.56849315068493,
+          23.630136986301366
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "4KclS73SVh-fKwgYbXSfH",
+      "type": "freedraw",
+      "x": -84.08782742126095,
+      "y": 1433.9333466235203,
+      "width": 13.127853881278552,
+      "height": 51.198630136986296,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9N",
+      "roundness": null,
+      "seed": 32401983,
+      "version": 197,
+      "versionNonce": 970778303,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1.3127853881279135
+        ],
+        [
+          0,
+          2.625570776255648
+        ],
+        [
+          1.3127853881278686,
+          6.563926940639209
+        ],
+        [
+          2.625570776255693,
+          11.815068493150683
+        ],
+        [
+          2.625570776255693,
+          17.06621004566216
+        ],
+        [
+          3.938356164383561,
+          18.378995433789893
+        ],
+        [
+          3.938356164383561,
+          21.00456621004572
+        ],
+        [
+          5.25114155251143,
+          24.94292237442928
+        ],
+        [
+          6.563926940639254,
+          27.56849315068493
+        ],
+        [
+          7.876712328767122,
+          32.81963470319641
+        ],
+        [
+          9.18949771689499,
+          35.44520547945205
+        ],
+        [
+          10.502283105022816,
+          40.696347031963526
+        ],
+        [
+          11.815068493150683,
+          43.321917808219176
+        ],
+        [
+          13.127853881278552,
+          45.94748858447482
+        ],
+        [
+          13.127853881278552,
+          48.573059360730646
+        ],
+        [
+          13.127853881278552,
+          49.88584474885838
+        ],
+        [
+          13.127853881278552,
+          51.198630136986296
+        ],
+        [
+          11.815068493150683,
+          51.198630136986296
+        ],
+        [
+          10.502283105022816,
+          51.198630136986296
+        ],
+        [
+          9.18949771689499,
+          51.198630136986296
+        ],
+        [
+          9.18949771689499,
+          51.198630136986296
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "5-cwFBUCNWp1n7lFvGKlI",
+      "type": "text",
+      "x": 92.48191144581446,
+      "y": 868.1228443404152,
+      "width": 312.44269802145817,
+      "height": 36.757990867579984,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9O",
+      "roundness": null,
+      "seed": 936500625,
+      "version": 280,
+      "versionNonce": 405780191,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758459631600,
+      "link": null,
+      "locked": false,
+      "text": "Предприятие угольное",
+      "fontSize": 29.40639269406397,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Предприятие угольное",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "5cs0BViZ375_tDWVKFExC",
+      "type": "text",
+      "x": 966.707617240622,
+      "y": 862.2704851318906,
+      "width": 478.61962890625,
+      "height": 125,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9P",
+      "roundness": null,
+      "seed": 1031456817,
+      "version": 125,
+      "versionNonce": 893982897,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758460260952,
+      "link": null,
+      "locked": false,
+      "text": "miner\nminers.go\n\nЗапуск добычи угля, возвращение канала с углём\nиз которого нужно читать добытый уголь",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "miner\nminers.go\n\nЗапуск добычи угля, возвращение канала с углём\nиз которого нужно читать добытый уголь",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "8uGddPACmWclDEMbfo76d",
+      "type": "text",
+      "x": -918.070160537157,
+      "y": 1854.4371517985564,
+      "width": 313.4300231933594,
+      "height": 86,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9Y",
+      "roundness": null,
+      "seed": 2126262455,
+      "version": 159,
+      "versionNonce": 1255074647,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695970443,
+      "link": null,
+      "locked": false,
+      "text": "     Пакет enterprise\n(всё, что связано с работой\nпредприятия)",
+      "fontSize": 22.933333333333334,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "     Пакет enterprise\n(всё, что связано с работой\nпредприятия)",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "XGrOJ5XGzjhIqFTeum3oT",
+      "type": "text",
+      "x": 207.6780464243384,
+      "y": 1863.5800089414138,
+      "width": 463.4173291015626,
+      "height": 76.00000000000003,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9Z",
+      "roundness": null,
+      "seed": 1595953625,
+      "version": 103,
+      "versionNonce": 1556774455,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758694671379,
+      "link": null,
+      "locked": false,
+      "text": "Пакет miner\n(всё, что связано с шахтёрами)",
+      "fontSize": 30.4,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Пакет miner\n(всё, что связано с шахтёрами)",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "Dka3W0qZM52BCtVL9rGUn",
+      "type": "text",
+      "x": -980.9288610114872,
+      "y": 2015.0085803699849,
+      "width": 471.26129272460935,
+      "height": 290,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9a",
+      "roundness": null,
+      "seed": 1369590713,
+      "version": 643,
+      "versionNonce": 36942903,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695956071,
+      "link": null,
+      "locked": false,
+      "text": "Нужно объявить общий\nсчётчик CoalCounter типа Coal\n(синоним int), нужно чтобы CoalCounter\nбыл доступен в пакете enterprise\nВ пакете miner функционал просто\nвыполняет сами функции, вне зависимости\nот текущей ситуации на производстве\nТо есть все проверки и прочее нужно\nпроизводить непосредственно в самом\nпакете enterprise",
+      "fontSize": 23.199999999999996,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Нужно объявить общий\nсчётчик CoalCounter типа Coal\n(синоним int), нужно чтобы CoalCounter\nбыл доступен в пакете enterprise\nВ пакете miner функционал просто\nвыполняет сами функции, вне зависимости\nот текущей ситуации на производстве\nТо есть все проверки и прочее нужно\nпроизводить непосредственно в самом\nпакете enterprise",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "zO1s3JYFVHGmR0RWr1XRQ",
+      "type": "text",
+      "x": 268.2155537485572,
+      "y": 2001.5800089414138,
+      "width": 306.9398498535156,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9c",
+      "roundness": null,
+      "seed": 501225751,
+      "version": 88,
+      "versionNonce": 1902878551,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758694671379,
+      "link": null,
+      "locked": false,
+      "text": "Структура шахтёров, их методы\n(run, info)",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Структура шахтёров, их методы\n(run, info)",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "FgZ8tqerO8IQBeCLIYnlm",
+      "type": "text",
+      "x": -1019.3558748228712,
+      "y": 2322.722866084271,
+      "width": 453.9986526489258,
+      "height": 210,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9d",
+      "roundness": null,
+      "seed": 1041866233,
+      "version": 529,
+      "versionNonce": 1077810519,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695956071,
+      "link": null,
+      "locked": false,
+      "text": "Контроль за тем, хватает ли денег чтобы\nнанять шахтёра производится в пакете\nenterprise, в случае если можем нанять\nшахтёра, то мы запускаем его метод\nrun в горутине и начинаем читать из канала,\nкоторый возвращает этот метод\nСкладываем полученные из канал значения\nв общий счётчик угля CoalCounter",
+      "fontSize": 21.000000000000007,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Контроль за тем, хватает ли денег чтобы\nнанять шахтёра производится в пакете\nenterprise, в случае если можем нанять\nшахтёра, то мы запускаем его метод\nrun в горутине и начинаем читать из канала,\nкоторый возвращает этот метод\nСкладываем полученные из канал значения\nв общий счётчик угля CoalCounter",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "phLdom86YlkpSwfPhTelv",
+      "type": "text",
+      "x": -994.213017680014,
+      "y": 2557.008580369985,
+      "width": 421.5596923828125,
+      "height": 150,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9f",
+      "roundness": null,
+      "seed": 1140264535,
+      "version": 384,
+      "versionNonce": 1285509751,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695956071,
+      "link": null,
+      "locked": false,
+      "text": "В начале игры запускается предприятие, у\nкоторого пассивно в фоне каждую секунду\nдобывается 1 уголь, реализуется через\nгорутину запущенную на фоне, которая \nс таймаутом в секунде увеличивает счётчик\nCoalCounter на один",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "В начале игры запускается предприятие, у\nкоторого пассивно в фоне каждую секунду\nдобывается 1 уголь, реализуется через\nгорутину запущенную на фоне, которая \nс таймаутом в секунде увеличивает счётчик\nCoalCounter на один",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "nH-yVycyV1iAJSnoVsSXo",
+      "type": "text",
+      "x": -929.9273033942997,
+      "y": 2729.722866084271,
+      "width": 397.69970703125,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9h",
+      "roundness": null,
+      "seed": 441398775,
+      "version": 245,
+      "versionNonce": 1880877975,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695956071,
+      "link": null,
+      "locked": false,
+      "text": "Игра запускается и спрашивает у игрока,\nчто он хочет сделать",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Игра запускается и спрашивает у игрока,\nчто он хочет сделать",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "LxE0l7Ztq20bVb3jBhUQc",
+      "type": "text",
+      "x": 1674.8403041825864,
+      "y": 2085.1157232271275,
+      "width": 494.15000174385835,
+      "height": 42.14285714285687,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9i",
+      "roundness": null,
+      "seed": 583674551,
+      "version": 212,
+      "versionNonce": 153367545,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695926324,
+      "link": null,
+      "locked": false,
+      "text": "HTTP структура и REST API",
+      "fontSize": 33.714285714285495,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "HTTP структура и REST API",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "CghesCEZbBVT7QPng3bhH",
+      "type": "text",
+      "x": 1203.293020053274,
+      "y": 2147.2347708461753,
+      "width": 138.90945739746095,
+      "height": 59.00000000000003,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9j",
+      "roundness": null,
+      "seed": 1106685431,
+      "version": 172,
+      "versionNonce": 122305591,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false,
+      "text": "/miner",
+      "fontSize": 47.20000000000001,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "/miner",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "pRddDeULdiYKHnlyLsrIL",
+      "type": "text",
+      "x": 1031.5647600977618,
+      "y": 2216.9014375128418,
+      "width": 493.7796630859375,
+      "height": 275,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9k",
+      "roundness": null,
+      "seed": 1369909177,
+      "version": 595,
+      "versionNonce": 1900256599,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false,
+      "text": "1. Описание: получить информацию о стоимости\nоплаты труда каждого класса шахтёров\nМетод: GET\nПаттерн: /miner/minerClass (smallMiner, mediumMiner\nbigMiner)\nВозвращает: \nУспех: DTO-структуру с описанием класса\nшахтёра (на основании класса minerInfo)\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1. Описание: получить информацию о стоимости\nоплаты труда каждого класса шахтёров\nМетод: GET\nПаттерн: /miner/minerClass (smallMiner, mediumMiner\nbigMiner)\nВозвращает: \nУспех: DTO-структуру с описанием класса\nшахтёра (на основании класса minerInfo)\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "Xd-5JQyULz8O2LWSTBACj",
+      "type": "text",
+      "x": 1030.7549609034259,
+      "y": 2478.4014375128418,
+      "width": 509.2796630859375,
+      "height": 275,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9l",
+      "roundness": null,
+      "seed": 1360686553,
+      "version": 756,
+      "versionNonce": 1404295799,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false,
+      "text": "2. Описание: нанять нового шахтёра\nМетод: POST\nПаттерн: /miner\nТело запроса: JSON с названием класса шахтёра, \nкоторого мы хотим нанять\nВозвращает: \nУспех: DTO-структуру с описанием класса нанятого\nшахтёра (на основании класса minerInfo)\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "2. Описание: нанять нового шахтёра\nМетод: POST\nПаттерн: /miner\nТело запроса: JSON с названием класса шахтёра, \nкоторого мы хотим нанять\nВозвращает: \nУспех: DTO-структуру с описанием класса нанятого\nшахтёра (на основании класса minerInfo)\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "yZmiUGUFK80_pn38_gaLZ",
+      "type": "text",
+      "x": 1024.924928554793,
+      "y": 2746.4014375128418,
+      "width": 533.3197021484375,
+      "height": 250,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9m",
+      "roundness": null,
+      "seed": 187883383,
+      "version": 976,
+      "versionNonce": 861893527,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false,
+      "text": "3. Описание: получить список всех работающих\nна данный момент шахтёров\nМетод: GET\nПаттерн: /miner\nВозвращает: \nУспех: срез, содержащий информацию о всех шахтёрах,\nработающих на данный момент\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "3. Описание: получить список всех работающих\nна данный момент шахтёров\nМетод: GET\nПаттерн: /miner\nВозвращает: \nУспех: срез, содержащий информацию о всех шахтёрах,\nработающих на данный момент\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "1fNtiO2oFSe3Dqfh0WWT-",
+      "type": "text",
+      "x": 1019.904909023543,
+      "y": 2984.9910414268165,
+      "width": 554.4795532226562,
+      "height": 300,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9n",
+      "roundness": null,
+      "seed": 992442649,
+      "version": 1309,
+      "versionNonce": 1195675585,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758866746455,
+      "link": null,
+      "locked": false,
+      "text": "4. Описание: получить список всех работающих\nна данный момент шахтёров определённого класса\nМетод: GET\nПаттерн: /miner?class=minerClass (smallMiner, mediumMiner,\nbigMiner)\nQuery-параметры: класс шахтёра\nВозвращает: \nУспех: срез, содержащий информацию о всех шахтёрах\nнужного класса, работающих на данный момент\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "4. Описание: получить список всех работающих\nна данный момент шахтёров определённого класса\nМетод: GET\nПаттерн: /miner?class=minerClass (smallMiner, mediumMiner,\nbigMiner)\nQuery-параметры: класс шахтёра\nВозвращает: \nУспех: срез, содержащий информацию о всех шахтёрах\nнужного класса, работающих на данный момент\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "LTZPPPQnEMEWr1BsAGN2y",
+      "type": "text",
+      "x": 1839.898093431095,
+      "y": 2148.2347708461766,
+      "width": 113.98794847124104,
+      "height": 55.00000000000005,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9o",
+      "roundness": null,
+      "seed": 1814125625,
+      "version": 188,
+      "versionNonce": 1353365975,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false,
+      "text": "/gear",
+      "fontSize": 44.000000000000036,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "/gear",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "j6T_R9szJT5pgRPK-Bl0B",
+      "type": "text",
+      "x": 1652.3415952214596,
+      "y": 2203.8458819572875,
+      "width": 493.7796630859375,
+      "height": 250,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9p",
+      "roundness": null,
+      "seed": 2110920375,
+      "version": 808,
+      "versionNonce": 22271201,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758871914781,
+      "link": null,
+      "locked": false,
+      "text": "1. Описание: получить информацию о стоимости\nвсех видов оборудования\nМетод: GET\nПаттерн: /gear\nВозвращает: \nУспех: DTO-структуру с описанием класса\nоборудования (на основании класса gearInfo)\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1. Описание: получить информацию о стоимости\nвсех видов оборудования\nМетод: GET\nПаттерн: /gear\nВозвращает: \nУспех: DTO-структуру с описанием класса\nоборудования (на основании класса gearInfo)\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "EHWHRXohnxy3nZk9mOIpU",
+      "type": "text",
+      "x": 1645.7027063325706,
+      "y": 2441.6236597350658,
+      "width": 551.4396362304688,
+      "height": 275,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9r",
+      "roundness": null,
+      "seed": 2088012793,
+      "version": 897,
+      "versionNonce": 2013884439,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false,
+      "text": "2. Описание: купить новое оборудование\nМетод: POST\nПаттерн: /gear\nТело запроса: JSON с названием класса оборудования, \nкоторое мы хотим купить\nВозвращает: \nУспех: DTO-структуру с описанием класса купленного\nоборудования (на основании класса gearInfo)\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "2. Описание: купить новое оборудование\nМетод: POST\nПаттерн: /gear\nТело запроса: JSON с названием класса оборудования, \nкоторое мы хотим купить\nВозвращает: \nУспех: DTO-структуру с описанием класса купленного\nоборудования (на основании класса gearInfo)\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "BzMBhMP6k4XVdqpFVkKpX",
+      "type": "text",
+      "x": 1649.2382423568763,
+      "y": 2729.6792152906214,
+      "width": 493.7796630859375,
+      "height": 250,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9s",
+      "roundness": null,
+      "seed": 1654844377,
+      "version": 1164,
+      "versionNonce": 263279927,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false,
+      "text": "3. Описание: получить информацию о том, какое\nоборудование уже куплено, а какое еще нет\nМетод: GET\nПаттерн: /gear\nВозвращает: \nУспех: срез, содержащий информацию о купленном\nна данный момент оборудовании\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "3. Описание: получить информацию о том, какое\nоборудование уже куплено, а какое еще нет\nМетод: GET\nПаттерн: /gear\nВозвращает: \nУспех: срез, содержащий информацию о купленном\nна данный момент оборудовании\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки\n",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "pmlIDxzVLqBR3BboCmGjM",
+      "type": "text",
+      "x": 2404.449308708873,
+      "y": 2167.3458819572893,
+      "width": 202.828667534722,
+      "height": 47.222222222222186,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9t",
+      "roundness": null,
+      "seed": 340172823,
+      "version": 171,
+      "versionNonce": 1868535383,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false,
+      "text": "/enterprise",
+      "fontSize": 37.77777777777773,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "/enterprise",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "W4kO5I8Fp3cYdfmYhNcXX",
+      "type": "text",
+      "x": 2272.786039665905,
+      "y": 2226.3458819572893,
+      "width": 493.7796630859375,
+      "height": 250,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9u",
+      "roundness": null,
+      "seed": 1068022009,
+      "version": 1133,
+      "versionNonce": 2112402295,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false,
+      "text": "1. Описание: получить промежуточную информацию\n(текущий баланс, сколько шахтёров было нанято\nза всё время и т.д. по желанию)\nМетод: GET\nПаттерн: /enterprise\nВозвращает: \nУспех: DTO-структуру с описанием текущего\nсостояния класса enterprise\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1. Описание: получить промежуточную информацию\n(текущий баланс, сколько шахтёров было нанято\nза всё время и т.д. по желанию)\nМетод: GET\nПаттерн: /enterprise\nВозвращает: \nУспех: DTO-структуру с описанием текущего\nсостояния класса enterprise\nОшибка: DTO-структуру ошибки с полем 'message',\nвременем ошибки",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "pDdzL_gU7FXMzut0X3NHm",
+      "type": "text",
+      "x": 2282.377459364872,
+      "y": 2600.374765183514,
+      "width": 494.47967529296875,
+      "height": 175,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9v",
+      "roundness": null,
+      "seed": 1474514487,
+      "version": 1500,
+      "versionNonce": 350271137,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758870037443,
+      "link": null,
+      "locked": false,
+      "text": "1. Описание: отправить запрос на завершение игры\nМетод: POST\nПаттерн: /end\nВозвращает: \nУспех: DTO-структуру с сообщением об успешном\nзавершением игры\nОшибка: паникует и ничего не возвращает",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1. Описание: отправить запрос на завершение игры\nМетод: POST\nПаттерн: /end\nВозвращает: \nУспех: DTO-структуру с сообщением об успешном\nзавершением игры\nОшибка: паникует и ничего не возвращает",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "i2lidjaLzBHhrhNv0a7MB",
+      "type": "rectangle",
+      "x": 1008.4060299390324,
+      "y": 2140.837945449353,
+      "width": 582,
+      "height": 1161.1428571428569,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9w",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2060900665,
+      "version": 204,
+      "versionNonce": 202211767,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "oZn2w_M3-KqUDAwkl5AnT",
+      "type": "rectangle",
+      "x": 1622.4060299390324,
+      "y": 2141.98080259221,
+      "width": 584,
+      "height": 824,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9x",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 264882583,
+      "version": 280,
+      "versionNonce": 1484927703,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695916775,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "Jnep_XFhmgOy2YDz6ivMt",
+      "type": "rectangle",
+      "x": 2242.406029939032,
+      "y": 2139.9808025922102,
+      "width": 567.9999999999998,
+      "height": 353.69850412819096,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9y",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 272911129,
+      "version": 185,
+      "versionNonce": 1138414191,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758869980790,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "uED7OELZhWGiy0WhBo6Tv",
+      "type": "text",
+      "x": 1756.0086232550043,
+      "y": 1913.496675608083,
+      "width": 456.7576497395846,
+      "height": 126.66666666666698,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b9z",
+      "roundness": null,
+      "seed": 354837433,
+      "version": 282,
+      "versionNonce": 2075290807,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695951919,
+      "link": null,
+      "locked": false,
+      "text": "          Пакет api\n(всё, что связано с HTTP\nсоставляющей игры)",
+      "fontSize": 33.777777777777864,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "          Пакет api\n(всё, что связано с HTTP\nсоставляющей игры)",
+      "autoResize": false,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "fssfkLTFWMoCHOPiyS72N",
+      "type": "rectangle",
+      "x": 976.3306331136351,
+      "y": 2062.746675608084,
+      "width": 1862,
+      "height": 1286,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bA0",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 968238521,
+      "version": 110,
+      "versionNonce": 2002651319,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695940142,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "9P23onoUNPJfGUu0fT-6w",
+      "type": "rectangle",
+      "x": -1085.669366886365,
+      "y": 1978.746675608084,
+      "width": 650,
+      "height": 868,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bA1",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 45470809,
+      "version": 49,
+      "versionNonce": 1802573271,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758695968492,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "EkiEBP2rO_TjGDQn6DtWC",
+      "type": "freedraw",
+      "x": 1403.255569962308,
+      "y": 2485.6034528057553,
+      "width": 26.401486494729397,
+      "height": 40.05742778510648,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bA3",
+      "roundness": null,
+      "seed": 882146689,
+      "version": 29,
+      "versionNonce": 1350697167,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758865895131,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0.91039608602523
+        ],
+        [
+          0.91039608602523,
+          1.82079217205046
+        ],
+        [
+          0.91039608602523,
+          3.6415843441004654
+        ],
+        [
+          0.91039608602523,
+          4.551980430125695
+        ],
+        [
+          1.82079217205046,
+          5.4623765161509255
+        ],
+        [
+          1.82079217205046,
+          6.3727726021761555
+        ],
+        [
+          1.82079217205046,
+          7.2831686882013855
+        ],
+        [
+          2.7311882580754627,
+          8.19356477422616
+        ],
+        [
+          2.7311882580754627,
+          9.10396086025139
+        ],
+        [
+          2.7311882580754627,
+          10.01435694627662
+        ],
+        [
+          2.7311882580754627,
+          10.924753032301851
+        ],
+        [
+          2.7311882580754627,
+          11.835149118327081
+        ],
+        [
+          3.6415843441006928,
+          11.835149118327081
+        ],
+        [
+          3.6415843441006928,
+          12.745545204352311
+        ],
+        [
+          3.6415843441006928,
+          13.655941290377086
+        ],
+        [
+          4.551980430125923,
+          13.655941290377086
+        ],
+        [
+          6.3727726021761555,
+          11.835149118327081
+        ],
+        [
+          10.924753032301851,
+          8.19356477422616
+        ],
+        [
+          14.566337376402544,
+          1.82079217205046
+        ],
+        [
+          17.29752563447778,
+          -4.551980430125695
+        ],
+        [
+          20.939109978578472,
+          -12.745545204351856
+        ],
+        [
+          23.670298236653935,
+          -19.11831780652801
+        ],
+        [
+          26.401486494729397,
+          -23.670298236653707
+        ],
+        [
+          26.401486494729397,
+          -26.401486494729397
+        ],
+        [
+          26.401486494729397,
+          -24.580694322678937
+        ],
+        [
+          26.401486494729397,
+          -23.670298236653707
+        ],
+        [
+          26.401486494729397,
+          -23.670298236653707
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "6ZmRY0lTrNdOLUSQnDA5H",
+      "type": "freedraw",
+      "x": 1305.8431887576173,
+      "y": 2778.750992505853,
+      "width": 18.20792172050301,
+      "height": 27.311882580754627,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bA4",
+      "roundness": null,
+      "seed": 109402383,
+      "version": 26,
+      "versionNonce": 144896175,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758865897932,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.91039608602523,
+          0
+        ],
+        [
+          0.91039608602523,
+          1.8207921720500053
+        ],
+        [
+          1.82079217205046,
+          3.6415843441004654
+        ],
+        [
+          2.7311882580754627,
+          8.19356477422616
+        ],
+        [
+          3.6415843441006928,
+          10.924753032301396
+        ],
+        [
+          3.6415843441006928,
+          12.745545204351856
+        ],
+        [
+          4.551980430125923,
+          12.745545204351856
+        ],
+        [
+          5.4623765161509255,
+          12.745545204351856
+        ],
+        [
+          7.2831686882013855,
+          11.835149118326626
+        ],
+        [
+          8.193564774226388,
+          10.014356946276166
+        ],
+        [
+          10.01435694627662,
+          7.283168688200931
+        ],
+        [
+          12.745545204352084,
+          3.6415843441004654
+        ],
+        [
+          14.566337376402544,
+          0
+        ],
+        [
+          15.476733462427546,
+          -3.64158434410092
+        ],
+        [
+          17.297525634478006,
+          -6.3727726021761555
+        ],
+        [
+          18.20792172050301,
+          -8.193564774226616
+        ],
+        [
+          18.20792172050301,
+          -9.103960860251846
+        ],
+        [
+          18.20792172050301,
+          -10.014356946277076
+        ],
+        [
+          18.20792172050301,
+          -11.835149118327081
+        ],
+        [
+          18.20792172050301,
+          -12.745545204352311
+        ],
+        [
+          18.20792172050301,
+          -13.655941290377541
+        ],
+        [
+          18.20792172050301,
+          -14.566337376402771
+        ],
+        [
+          17.297525634478006,
+          -13.655941290377541
+        ],
+        [
+          17.297525634478006,
+          -13.655941290377541
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "fcB4mTZNjihOEUmNnnXqr",
+      "type": "freedraw",
+      "x": 1502.4887433390497,
+      "y": 2221.588587858465,
+      "width": 29.132674752804633,
+      "height": 31.863863010880323,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bA5",
+      "roundness": null,
+      "seed": 1473219905,
+      "version": 22,
+      "versionNonce": 469268449,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758866724926,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.91039608602523,
+          0.91039608602523
+        ],
+        [
+          0.91039608602523,
+          2.73118825807569
+        ],
+        [
+          1.8207921720502327,
+          4.551980430125695
+        ],
+        [
+          1.8207921720502327,
+          5.4623765161509255
+        ],
+        [
+          2.7311882580754627,
+          6.3727726021761555
+        ],
+        [
+          3.6415843441004654,
+          7.2831686882013855
+        ],
+        [
+          3.6415843441004654,
+          8.193564774226616
+        ],
+        [
+          4.551980430125695,
+          8.193564774226616
+        ],
+        [
+          6.372772602175928,
+          8.193564774226616
+        ],
+        [
+          9.10396086025139,
+          6.3727726021761555
+        ],
+        [
+          12.745545204352084,
+          2.73118825807569
+        ],
+        [
+          17.29752563447778,
+          -2.7311882580752354
+        ],
+        [
+          22.759902150628704,
+          -9.10396086025139
+        ],
+        [
+          26.40148649472917,
+          -15.476733462427546
+        ],
+        [
+          28.22227866677963,
+          -20.02871389255324
+        ],
+        [
+          29.132674752804633,
+          -22.759902150628477
+        ],
+        [
+          29.132674752804633,
+          -23.670298236653707
+        ],
+        [
+          29.132674752804633,
+          -21.849506064603247
+        ],
+        [
+          28.22227866677963,
+          -20.02871389255324
+        ],
+        [
+          28.22227866677963,
+          -20.02871389255324
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "KZumg0wXnOG6_qMh0HuJQ",
+      "type": "freedraw",
+      "x": 1521.6070611455784,
+      "y": 3017.274767044441,
+      "width": 24.580694322678937,
+      "height": 48.2509925593331,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bA6",
+      "roundness": null,
+      "seed": 1278109487,
+      "version": 18,
+      "versionNonce": 3025487,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758867789348,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0.91039608602523
+        ],
+        [
+          0.9103960860250027,
+          2.7311882580752354
+        ],
+        [
+          0.9103960860250027,
+          5.4623765161509255
+        ],
+        [
+          2.7311882580752354,
+          8.19356477422616
+        ],
+        [
+          3.6415843441004654,
+          9.10396086025139
+        ],
+        [
+          4.551980430125695,
+          10.01435694627662
+        ],
+        [
+          6.372772602175701,
+          10.01435694627662
+        ],
+        [
+          9.10396086025139,
+          6.372772602175701
+        ],
+        [
+          12.745545204351856,
+          -0.91039608602523
+        ],
+        [
+          16.38712954845232,
+          -9.10396086025139
+        ],
+        [
+          19.11831780652801,
+          -16.387129548452776
+        ],
+        [
+          21.849506064603247,
+          -23.670298236653707
+        ],
+        [
+          23.670298236653707,
+          -30.953466924855093
+        ],
+        [
+          24.580694322678937,
+          -35.50544735498079
+        ],
+        [
+          24.580694322678937,
+          -38.23663561305648
+        ],
+        [
+          24.580694322678937,
+          -38.23663561305648
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "WO5JGDvi8h-24k5Wy_lUp",
+      "type": "text",
+      "x": 2469.4393321391426,
+      "y": 2538.4064257952123,
+      "width": 100.7119869014109,
+      "height": 57.77425909690557,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bA8",
+      "roundness": null,
+      "seed": 1495438465,
+      "version": 184,
+      "versionNonce": 2009133729,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758870043577,
+      "link": null,
+      "locked": false,
+      "text": "/end",
+      "fontSize": 46.21940727752444,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "/end",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "DskKB0NkID_lN05Hd46Tb",
+      "type": "rectangle",
+      "x": 2262.7130540098965,
+      "y": 2526.338865301668,
+      "width": 550.7024743655218,
+      "height": 271.7628563859271,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bA9",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2014468065,
+      "version": 417,
+      "versionNonce": 117282016,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905069558,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "s28D3IyIH5OUYgj_jyt2y",
+      "type": "freedraw",
+      "x": 2120.6476857501275,
+      "y": 2212.4846269982113,
+      "width": 40.05742778510648,
+      "height": 50.071784731383104,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAF",
+      "roundness": null,
+      "seed": 2011535823,
+      "version": 18,
+      "versionNonce": 2028300527,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758872338266,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9103960860247753,
+          0.91039608602523
+        ],
+        [
+          1.8207921720500053,
+          2.7311882580752354
+        ],
+        [
+          3.6415843441000106,
+          5.4623765161509255
+        ],
+        [
+          4.551980430125695,
+          7.283168688200931
+        ],
+        [
+          6.372772602175701,
+          9.10396086025139
+        ],
+        [
+          6.372772602175701,
+          10.01435694627662
+        ],
+        [
+          7.283168688200931,
+          10.01435694627662
+        ],
+        [
+          10.924753032301396,
+          8.19356477422616
+        ],
+        [
+          17.29752563447755,
+          2.7311882580752354
+        ],
+        [
+          23.670298236653252,
+          -4.551980430125695
+        ],
+        [
+          30.043070838829408,
+          -12.745545204352311
+        ],
+        [
+          35.50544735498033,
+          -22.759902150628932
+        ],
+        [
+          38.23663561305602,
+          -31.863863010880323
+        ],
+        [
+          40.05742778510648,
+          -38.23663561305648
+        ],
+        [
+          40.05742778510648,
+          -40.05742778510648
+        ],
+        [
+          40.05742778510648,
+          -40.05742778510648
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "ZinJLqhqaDDtXLa2hGg8u",
+      "type": "freedraw",
+      "x": 2057.830355814392,
+      "y": 2444.6356289346236,
+      "width": 32.7742590969051,
+      "height": 51.892576903433564,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAG",
+      "roundness": null,
+      "seed": 183177441,
+      "version": 17,
+      "versionNonce": 1346095791,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758874268267,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1.82079217205046
+        ],
+        [
+          0.91039608602523,
+          2.73118825807569
+        ],
+        [
+          2.73118825807569,
+          10.01435694627662
+        ],
+        [
+          5.4623765161509255,
+          15.476733462427546
+        ],
+        [
+          7.2831686882013855,
+          18.207921720503236
+        ],
+        [
+          8.19356477422616,
+          18.207921720503236
+        ],
+        [
+          10.924753032301851,
+          17.297525634478006
+        ],
+        [
+          14.566337376402316,
+          10.924753032301851
+        ],
+        [
+          17.29752563447755,
+          0.91039608602523
+        ],
+        [
+          22.759902150628932,
+          -10.01435694627662
+        ],
+        [
+          28.222278666779403,
+          -20.939109978578472
+        ],
+        [
+          30.953466924854638,
+          -28.222278666779403
+        ],
+        [
+          32.7742590969051,
+          -32.7742590969051
+        ],
+        [
+          32.7742590969051,
+          -33.68465518293033
+        ],
+        [
+          32.7742590969051,
+          -33.68465518293033
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "EsoktyU9Z1OVPGW9wR0S7",
+      "type": "freedraw",
+      "x": 2128.841250524353,
+      "y": 2764.18465512945,
+      "width": 23.670298236654162,
+      "height": 49.161388645357874,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAJ",
+      "roundness": null,
+      "seed": 170415201,
+      "version": 18,
+      "versionNonce": 1264324417,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758874273147,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1.82079217205046
+        ],
+        [
+          0,
+          4.551980430125695
+        ],
+        [
+          0.9103960860256848,
+          7.283168688200931
+        ],
+        [
+          1.82079217205046,
+          9.10396086025139
+        ],
+        [
+          2.73118825807569,
+          10.01435694627662
+        ],
+        [
+          5.46237651615138,
+          10.01435694627662
+        ],
+        [
+          10.014356946277076,
+          7.283168688200931
+        ],
+        [
+          14.566337376402771,
+          0
+        ],
+        [
+          19.118317806528466,
+          -8.19356477422616
+        ],
+        [
+          21.849506064603702,
+          -15.476733462427546
+        ],
+        [
+          23.670298236654162,
+          -22.759902150628477
+        ],
+        [
+          23.670298236654162,
+          -30.043070838829863
+        ],
+        [
+          23.670298236654162,
+          -35.50544735498079
+        ],
+        [
+          23.670298236654162,
+          -38.23663561305602
+        ],
+        [
+          23.670298236654162,
+          -39.14703169908125
+        ],
+        [
+          23.670298236654162,
+          -39.14703169908125
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "bZQgwP22uSry-CyhQ6LAe",
+      "type": "freedraw",
+      "x": 2771.5808872581074,
+      "y": 2234.334133062815,
+      "width": 30.953466924855093,
+      "height": 47.340596473307414,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAK",
+      "roundness": null,
+      "seed": 1872900320,
+      "version": 19,
+      "versionNonce": 1374947616,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905063467,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.73118825807569
+        ],
+        [
+          0,
+          4.55198043012615
+        ],
+        [
+          0,
+          6.3727726021761555
+        ],
+        [
+          0,
+          8.193564774226616
+        ],
+        [
+          0.91039608602523,
+          9.103960860251846
+        ],
+        [
+          1.82079217205046,
+          10.01435694627662
+        ],
+        [
+          2.73118825807569,
+          10.01435694627662
+        ],
+        [
+          5.4623765161509255,
+          8.193564774226616
+        ],
+        [
+          10.01435694627662,
+          0.91039608602523
+        ],
+        [
+          15.476733462427546,
+          -8.19356477422616
+        ],
+        [
+          20.939109978578472,
+          -17.29752563447755
+        ],
+        [
+          26.401486494729397,
+          -25.491090408703712
+        ],
+        [
+          30.043070838829863,
+          -32.7742590969051
+        ],
+        [
+          30.953466924855093,
+          -36.41584344100556
+        ],
+        [
+          30.953466924855093,
+          -37.32623952703079
+        ],
+        [
+          29.132674752804633,
+          -34.59505126895556
+        ],
+        [
+          29.132674752804633,
+          -34.59505126895556
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "_X0h-8G1dob9LI_WEuC4S",
+      "type": "freedraw",
+      "x": 2785.2368285484845,
+      "y": 2610.327716591201,
+      "width": 16.387129548452776,
+      "height": 51.89257690343311,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAL",
+      "roundness": null,
+      "seed": 973636896,
+      "version": 16,
+      "versionNonce": 324625696,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905071467,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0.91039608602523
+        ],
+        [
+          0,
+          3.6415843441004654
+        ],
+        [
+          0.91039608602523,
+          5.4623765161509255
+        ],
+        [
+          1.82079217205046,
+          7.2831686882013855
+        ],
+        [
+          3.64158434410092,
+          8.19356477422616
+        ],
+        [
+          5.46237651615138,
+          8.19356477422616
+        ],
+        [
+          8.193564774226616,
+          7.2831686882013855
+        ],
+        [
+          10.924753032301851,
+          0
+        ],
+        [
+          11.835149118327081,
+          -10.01435694627662
+        ],
+        [
+          12.745545204352311,
+          -20.939109978578472
+        ],
+        [
+          14.566337376402771,
+          -32.7742590969051
+        ],
+        [
+          15.476733462427546,
+          -41.87821995715649
+        ],
+        [
+          16.387129548452776,
+          -43.69901212920695
+        ],
+        [
+          16.387129548452776,
+          -43.69901212920695
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "gUaOGOkWzlbZm3HUZE8sp",
+      "type": "freedraw",
+      "x": 2338.4739513427276,
+      "y": 1952.7418295330203,
+      "width": 310.3566865089906,
+      "height": 282.3966246613338,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAM",
+      "roundness": null,
+      "seed": 1809489184,
+      "version": 17,
+      "versionNonce": 1397122272,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905074876,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.7960061847657016
+        ],
+        [
+          2.796006184765247,
+          16.77603710859421
+        ],
+        [
+          8.38801855429665,
+          36.348080401953666
+        ],
+        [
+          22.368049478125613,
+          58.71612988007928
+        ],
+        [
+          39.14408658671937,
+          78.28817317343919
+        ],
+        [
+          55.92012369531358,
+          83.88018554297037
+        ],
+        [
+          83.88018554297014,
+          75.49216698867349
+        ],
+        [
+          120.22826594492426,
+          44.73609895625077
+        ],
+        [
+          162.16835871640933,
+          2.7960061847657016
+        ],
+        [
+          206.9044576726601,
+          -50.328111325782174
+        ],
+        [
+          248.84455044414517,
+          -106.24823502109575
+        ],
+        [
+          279.60061847656834,
+          -148.18832779258128
+        ],
+        [
+          301.96866795469305,
+          -184.53640819453494
+        ],
+        [
+          310.3566865089906,
+          -198.51643911836345
+        ],
+        [
+          310.3566865089906,
+          -198.51643911836345
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "-4u_3zGphU5wYgD1eL3VK",
+      "type": "freedraw",
+      "x": -843.3810869206168,
+      "y": 1751.4293842298916,
+      "width": 156.57634634687815,
+      "height": 187.33241437930042,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAN",
+      "roundness": null,
+      "seed": 2027597024,
+      "version": 18,
+      "versionNonce": 1491808480,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905078016,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.7960061847657016
+        ],
+        [
+          2.7960061847657016,
+          11.184024739062579
+        ],
+        [
+          8.388018554297105,
+          27.96006184765679
+        ],
+        [
+          13.980030923828508,
+          44.73609895625077
+        ],
+        [
+          22.368049478125386,
+          61.51213606484498
+        ],
+        [
+          27.96006184765679,
+          69.90015461914186
+        ],
+        [
+          30.75606803242249,
+          69.90015461914186
+        ],
+        [
+          33.55207421718819,
+          69.90015461914186
+        ],
+        [
+          41.9400927714853,
+          64.30814224961068
+        ],
+        [
+          58.71612988007928,
+          44.73609895625077
+        ],
+        [
+          81.08417935820466,
+          8.388018554296877
+        ],
+        [
+          103.45222883633028,
+          -30.75606803242249
+        ],
+        [
+          123.02427212968996,
+          -61.51213606484498
+        ],
+        [
+          142.59631542304965,
+          -89.47219791250177
+        ],
+        [
+          156.57634634687815,
+          -117.43225976015856
+        ],
+        [
+          156.57634634687815,
+          -117.43225976015856
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "08UJRx-CB5PZLkFpFJ7lq",
+      "type": "freedraw",
+      "x": 322.5534921266719,
+      "y": 1776.5934398927827,
+      "width": 137.00430305351847,
+      "height": 204.10845148789463,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAO",
+      "roundness": null,
+      "seed": 482113760,
+      "version": 20,
+      "versionNonce": 1818550496,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905079539,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.7960061847657016
+        ],
+        [
+          0,
+          8.388018554297105
+        ],
+        [
+          2.7960061847657016,
+          19.57204329335991
+        ],
+        [
+          8.388018554297105,
+          33.55207421718819
+        ],
+        [
+          19.57204329335991,
+          47.5321051410167
+        ],
+        [
+          25.164055662891087,
+          58.71612988007928
+        ],
+        [
+          33.55207421718819,
+          58.71612988007928
+        ],
+        [
+          41.9400927714853,
+          53.1241175105481
+        ],
+        [
+          55.92012369531358,
+          27.96006184765679
+        ],
+        [
+          69.90015461914209,
+          5.592012369531403
+        ],
+        [
+          86.67619172773607,
+          -19.572043293359684
+        ],
+        [
+          97.86021646679887,
+          -39.14408658671937
+        ],
+        [
+          109.04424120586168,
+          -58.71612988007928
+        ],
+        [
+          117.43225976015856,
+          -75.49216698867326
+        ],
+        [
+          123.02427212968996,
+          -95.06421028203295
+        ],
+        [
+          131.41229068398707,
+          -120.22826594492426
+        ],
+        [
+          137.00430305351847,
+          -145.39232160781535
+        ],
+        [
+          137.00430305351847,
+          -145.39232160781535
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "sqsoMf_Z1moQirW7zfIKM",
+      "type": "freedraw",
+      "x": 96.07699116065214,
+      "y": 62.64164863142037,
+      "width": 206.90445767266033,
+      "height": 204.10845148789463,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAP",
+      "roundness": null,
+      "seed": 25831648,
+      "version": 19,
+      "versionNonce": 200184096,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905080811,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5.592012369531176,
+          13.980030923828394
+        ],
+        [
+          27.96006184765679,
+          53.12411751054799
+        ],
+        [
+          44.73609895625077,
+          83.88018554297048
+        ],
+        [
+          61.51213606484498,
+          111.84024739062727
+        ],
+        [
+          81.08417935820466,
+          131.41229068398707
+        ],
+        [
+          89.47219791250177,
+          134.20829686875265
+        ],
+        [
+          97.86021646679865,
+          125.82027831445566
+        ],
+        [
+          111.84024739062716,
+          100.65622265156458
+        ],
+        [
+          125.82027831445566,
+          67.10414843437638
+        ],
+        [
+          145.39232160781535,
+          30.75606803242249
+        ],
+        [
+          162.16835871640933,
+          0
+        ],
+        [
+          181.74040200976924,
+          -27.96006184765679
+        ],
+        [
+          195.72043293359752,
+          -50.328111325782174
+        ],
+        [
+          204.10845148789463,
+          -61.512136064844924
+        ],
+        [
+          206.90445767266033,
+          -67.10414843437633
+        ],
+        [
+          206.90445767266033,
+          -69.90015461914197
+        ],
+        [
+          206.90445767266033,
+          -69.90015461914197
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "ZMpEVbSkzNRARvDPfLkmL",
+      "type": "freedraw",
+      "x": 1275.9916011317691,
+      "y": 224.81000734782992,
+      "width": 262.82458136797413,
+      "height": 262.8245813679739,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAQ",
+      "roundness": null,
+      "seed": 169134368,
+      "version": 18,
+      "versionNonce": 1141867808,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905081595,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          8.388018554296991
+        ],
+        [
+          11.184024739062806,
+          33.55207421718808
+        ],
+        [
+          27.960061847657016,
+          53.124117510547876
+        ],
+        [
+          53.12411751054833,
+          81.08417935820466
+        ],
+        [
+          78.28817317343919,
+          95.06421028203306
+        ],
+        [
+          106.2482350210962,
+          95.06421028203306
+        ],
+        [
+          137.00430305351847,
+          81.08417935820466
+        ],
+        [
+          167.7603710859412,
+          47.53210514101659
+        ],
+        [
+          195.72043293359775,
+          -2.7960061847657016
+        ],
+        [
+          220.88448859648906,
+          -55.92012369531369
+        ],
+        [
+          240.45653188984852,
+          -100.65622265156458
+        ],
+        [
+          254.43656281367703,
+          -137.00430305351836
+        ],
+        [
+          262.82458136797413,
+          -162.16835871640956
+        ],
+        [
+          262.82458136797413,
+          -167.76037108594085
+        ],
+        [
+          260.02857518320843,
+          -167.76037108594085
+        ],
+        [
+          260.02857518320843,
+          -167.76037108594085
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "4LEoAJCF4efKuDfOOLyNb",
+      "type": "freedraw",
+      "x": 778.3025002434783,
+      "y": -85.54667916116068,
+      "width": 360.6847978347728,
+      "height": 246.04854425937987,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAR",
+      "roundness": null,
+      "seed": 1032371488,
+      "version": 19,
+      "versionNonce": 1498327264,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905082265,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5.592012369531346
+        ],
+        [
+          0,
+          19.572043293359798
+        ],
+        [
+          5.592012369531403,
+          30.75606803242249
+        ],
+        [
+          19.572043293359457,
+          50.32811132578223
+        ],
+        [
+          39.14408658671937,
+          69.90015461914203
+        ],
+        [
+          64.30814224961068,
+          83.88018554297042
+        ],
+        [
+          92.26820409726724,
+          89.47219791250177
+        ],
+        [
+          125.82027831445566,
+          83.88018554297042
+        ],
+        [
+          173.35238345547214,
+          61.51213606484498
+        ],
+        [
+          226.47650096602,
+          22.368049478125442
+        ],
+        [
+          274.0086061070365,
+          -19.57204329335974
+        ],
+        [
+          313.15269269375585,
+          -61.51213606484498
+        ],
+        [
+          338.31674835664717,
+          -100.65622265156452
+        ],
+        [
+          355.0927854652414,
+          -131.412290683987
+        ],
+        [
+          360.6847978347728,
+          -150.98433397734675
+        ],
+        [
+          360.6847978347728,
+          -156.5763463468781
+        ],
+        [
+          360.6847978347728,
+          -156.5763463468781
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "hODZcUbJG2GVGFWTUNw_j",
+      "type": "text",
+      "x": 390.77424016730106,
+      "y": -456.94804445098106,
+      "width": 887.3474121093743,
+      "height": 107.49999999999997,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAS",
+      "roundness": null,
+      "seed": 77721824,
+      "version": 116,
+      "versionNonce": 1336197408,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905103672,
+      "link": null,
+      "locked": false,
+      "text": "Игра: угольная шахта",
+      "fontSize": 85.99999999999993,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Игра: угольная шахта",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "zSdsrIiD7qkf5703CQEZX",
+      "type": "freedraw",
+      "x": 1321.0951223287584,
+      "y": -417.7813777843144,
+      "width": 93.33333333333326,
+      "height": 131.66666666666669,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bAX",
+      "roundness": null,
+      "seed": 1424284960,
+      "version": 22,
+      "versionNonce": 84758816,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1758905118089,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1.6666666666666288
+        ],
+        [
+          0,
+          6.666666666666629
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          0,
+          33.333333333333314
+        ],
+        [
+          3.3333333333332575,
+          33.333333333333314
+        ],
+        [
+          10,
+          33.333333333333314
+        ],
+        [
+          16.666666666666742,
+          33.333333333333314
+        ],
+        [
+          26.666666666666742,
+          23.333333333333314
+        ],
+        [
+          38.33333333333326,
+          5
+        ],
+        [
+          53.33333333333326,
+          -18.33333333333337
+        ],
+        [
+          66.66666666666674,
+          -43.33333333333337
+        ],
+        [
+          80,
+          -70
+        ],
+        [
+          88.33333333333326,
+          -88.33333333333337
+        ],
+        [
+          93.33333333333326,
+          -96.66666666666674
+        ],
+        [
+          93.33333333333326,
+          -98.33333333333337
+        ],
+        [
+          91.66666666666674,
+          -91.66666666666669
+        ],
+        [
+          86.66666666666674,
+          -81.66666666666669
+        ],
+        [
+          86.66666666666674,
+          -81.66666666666669
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": null
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff",
+    "lockedMultiSelections": {}
+  },
+  "files": {}
+}
